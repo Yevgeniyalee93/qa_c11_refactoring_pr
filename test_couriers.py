@@ -25,6 +25,7 @@ def new_courier_data():
 
 
 @pytest.mark.usefixtures("fake_server")
+
 class TestCourierAPIClient:
 
     def test_get_courier_by_id(self, client):
